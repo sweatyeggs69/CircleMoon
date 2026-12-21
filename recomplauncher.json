@@ -4,7 +4,7 @@
   "name": "CircleMoon",
   "repo": "sweatyeggs69/CircleMoon",
   "start": {
-    "program": ["CircleMoon.exe", "usr/bin/circlemoon", "circlemoon", "AppRun"],
+    "program": ["CircleMoon.exe", "CircleMoon-Windows-x64.exe", "usr/bin/circlemoon", "circlemoon", "AppRun"],
     "args": []
   },
   "config": [
